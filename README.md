@@ -1,6 +1,6 @@
 # C Programming Projects
 
-A structured collection of  C programs covering practical applications, financial tracking systems, academic calculators, and fundamental programming concepts.
+A structured collection of  C programs covering fundamental C programming concepts.
 
 ---
 
